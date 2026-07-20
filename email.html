@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Email Marketing &amp; Lifecycle Automation — Diana Rettob</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#0d1117;color:#E6EDF3;line-height:1.65}
+.wrap{max-width:860px;margin:0 auto;padding:56px 24px 80px}
+.kick{color:#D4AF37;font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+h1{color:#fff;font-size:38px;font-weight:800;line-height:1.15;margin:14px 0 10px;letter-spacing:-.5px}
+.lede{color:#B9C2CD;font-size:17px;max-width:640px}
+.by{color:#B9C2CD;font-size:14px;margin-top:20px;padding-bottom:34px;border-bottom:1px solid #1b2431}
+h2{color:#fff;font-size:25px;font-weight:700;margin:56px 0 6px}
+h2 .num{color:#D4AF37}
+.tag{display:inline-block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;
+ padding:4px 10px;border-radius:20px;margin-bottom:14px}
+.tag.real{background:rgba(212,175,55,.15);color:#D4AF37;border:1px solid rgba(212,175,55,.4)}
+.tag.demo{background:rgba(94,234,212,.12);color:#5eead4;border:1px solid rgba(94,234,212,.35)}
+h3{color:#D4AF37;font-size:14px;letter-spacing:1.5px;text-transform:uppercase;margin:28px 0 10px;font-weight:700}
+p{margin-bottom:14px;color:#C9D1D9}
+ul{margin:0 0 14px 20px;color:#C9D1D9}
+li{margin-bottom:7px}
+b{color:#fff}
+.metrics{display:flex;flex-wrap:wrap;gap:14px;margin:24px 0 8px}
+.m{flex:1 1 150px;background:#0b1017;border:1px solid #223;border-radius:10px;padding:18px 16px}
+.m .big{color:#D4AF37;font-size:31px;font-weight:800;line-height:1.1}
+.m .lbl{color:#8B949E;font-size:12.5px;margin-top:5px}
+pre{background:#0b1017;border:1px solid #223;border-radius:10px;padding:20px;overflow-x:auto;
+ color:#C9D1D9;font-family:'Consolas','Courier New',monospace;font-size:13px;line-height:1.6;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;margin-bottom:14px;font-size:14.5px}
+th{color:#D4AF37;text-align:left;padding:9px 10px;border-bottom:1px solid #2a3746;font-size:12px;
+ letter-spacing:1px;text-transform:uppercase}
+td{padding:9px 10px;border-bottom:1px solid #1b2431;color:#C9D1D9;vertical-align:top}
+.note{background:rgba(94,234,212,.06);border-left:3px solid #5eead4;padding:14px 18px;border-radius:0 8px 8px 0;
+ margin-bottom:14px;color:#B9C2CD;font-size:14.5px}
+.foot{margin-top:64px;padding-top:28px;border-top:1px solid #1b2431;color:#8B949E;font-size:14px}
+.foot a{color:#D4AF37;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="kick">HubSpot · MailerLite · Make · Mailchimp · Twilio</div>
+<h1>Email Marketing &amp;<br>Lifecycle Automation</h1>
+<p class="lede">Two case studies: a B2B nurture programme that converted 8% of a cold list into paying
+enrolments, and a behaviour-branched cart recovery system built with email and SMS.</p>
+<div class="by">Diana Rettob · HubSpot CRM &amp; AI Automation Specialist</div>
+
+<h2><span class="num">01</span> — B2B Lead Nurture Programme</h2>
+<span class="tag real">Client work · Interscale</span>
+
+<h3>The problem</h3>
+<p>Around <b>500 leads</b> had come in from Revit-related campaigns. They were sitting in the CRM
+untouched: no segmentation, no follow-up sequence, and no way for sales to tell who was worth calling.
+Everyone received the same message, or nothing at all.</p>
+
+<h3>What I built</h3>
+<ul>
+<li><b>Segmentation by sector</b> — leads split by industry so each group received language relevant to their work, not generic product copy</li>
+<li><b>Drip nurture sequence</b> — staged emails moving contacts from unaware to considering, rather than pitching on first contact</li>
+<li><b>Engagement-based scoring</b> — opens and clicks used to identify genuine interest; only engaged leads were promoted to the deal pipeline</li>
+<li><b>Automated task creation</b> — when a lead crossed the engagement threshold, HubSpot created a task for the right rep, so no hot lead sat idle</li>
+<li><b>Reporting dashboards</b> — campaign performance, pipeline health, and lead status visible in one place</li>
+</ul>
+
+<h3>Result</h3>
+<div class="metrics">
+  <div class="m"><div class="big">8%</div><div class="lbl">Cold leads converted to paid enrolments</div></div>
+  <div class="m"><div class="big">~40</div><div class="lbl">Enrolments from ~500 leads</div></div>
+  <div class="m"><div class="big">&gt;10%</div><div class="lbl">Hot-lead close rate within one month</div></div>
+</div>
+
+<div class="note">The decision that mattered: leads were not pushed to sales on volume, but on
+behaviour. Sales stopped calling cold names and started calling people who had already engaged —
+which is where the close rate came from.</div>
+
+<h2><span class="num">02</span> — Cart Recovery: Email + SMS</h2>
+<span class="tag demo">Build demonstration · MailerLite + Make + Twilio</span>
+
+<h3>The problem it solves</h3>
+<p>Most shoppers who add to cart never return. A single reminder email treats every one of them the
+same — yet someone who <b>opened and ignored</b> has a different problem from someone who
+<b>never saw the email at all</b>. The first has an objection. The second has an attention problem.
+They need different responses, and different channels.</p>
+
+<h3>The flow</h3>
+<pre>Trigger — joins group "Cart Abandoned"
+   |
+   +-- Delay 1 hour        (not instant: feels like surveillance)
+   |
+Email 01 — Cart reminder   (no discount yet)
+   |
+   +-- Delay 24 hours      (gives the open time to happen)
+   |
+Condition — was Email 01 opened?
+   |
+   +-- YES -> Email 02B — objections answered, then free shipping
+   |            |
+   |            +-- Delay 48 hours
+   |            |
+   |          Email 03 — last call
+   |            |
+   |          Exit
+   |
+   +-- NO  -> SMS via Twilio (Make.com)  &lt;-- channel switch
+                |
+              Exit
+
+Exit condition: tag "purchased" removes the contact from the flow</pre>
+
+<h3>Decisions behind it</h3>
+<table>
+<tr><th>Decision</th><th>Reasoning</th></tr>
+<tr><td>No discount in Email 01</td><td>Discounting within the first hour teaches customers that abandoning a cart earns a price cut. It damages margin permanently.</td></tr>
+<tr><td>24-hour delay before the condition</td><td>Conditions evaluate the moment they are reached. Without the delay, nobody has had time to open, and every contact falls to the "No" branch.</td></tr>
+<tr><td>Objections before incentive (Yes branch)</td><td>An open without a click signals hesitation, not price sensitivity. Returns policy and shipping time are addressed first; the incentive closes.</td></tr>
+<tr><td>SMS only on the No branch</td><td>Sending more email to someone who ignored the first is wasted. Changing channel is what recovers attention — and it never overlaps with the email branch.</td></tr>
+<tr><td>Exit on purchase</td><td>Without it, paying customers keep receiving "your cart is waiting" — the fastest route to an unsubscribe.</td></tr>
+</table>
+
+<h3>Technical scope</h3>
+<ul>
+<li>Behaviour-branched automation built in MailerLite (trigger, delays, conditions, exit rules)</li>
+<li>Custom fields for product and price personalisation across every message</li>
+<li>SMS delivered through Twilio, orchestrated via Make.com — API integration, not a native connector</li>
+<li>Open and click tracking enabled to feed the branching logic</li>
+</ul>
+
+<h2><span class="num">03</span> — How I Test</h2>
+
+<p>Subject lines are tested as a hypothesis, not a coin flip. Each variant is written to answer a
+question about the audience, so that the result teaches something regardless of which one wins.</p>
+
+<table>
+<tr><th>Variant A</th><th>Variant B</th><th>What the result tells us</th></tr>
+<tr>
+  <td>You left something behind</td>
+  <td>Still thinking it over?</td>
+  <td>If B wins, the audience rejects transactional tone — apply that voice to the whole programme.</td>
+</tr>
+<tr>
+  <td>Free shipping — 24 hours</td>
+  <td>A few things people ask before ordering</td>
+  <td>If B wins, the barrier is doubt rather than price. That changes the entire retention strategy.</td>
+</tr>
+<tr>
+  <td>Last call — cart expires tonight</td>
+  <td>Should we let this go?</td>
+  <td>Time urgency versus loss aversion. B typically performs better for premium brands, A for volume.</td>
+</tr>
+</table>
+
+<div class="note">The winning subject line matters less than the decision it produces. A test that does
+not change what happens next was not worth running.</div>
+
+<h3>Metrics tracked</h3>
+<ul>
+<li>Open rate and click-through rate per email and per branch</li>
+<li>Branch distribution — what proportion reaches Yes versus No, which reveals whether the delay is set correctly</li>
+<li>Conversion and revenue attributed to the flow</li>
+<li>Unsubscribe rate per message, to catch sequences that push too hard</li>
+</ul>
+
+<div class="foot">
+<b>Diana Rettob</b> — HubSpot CRM &amp; AI Automation Specialist<br>
+<a href="mailto:dianarettob@gmail.com">dianarettob@gmail.com</a> ·
+<a href="https://calendly.com/dianarettob/15-minute-intro-call">Book a 15-minute call</a>
+</div>
+
+</div>
+</body>
+</html>
